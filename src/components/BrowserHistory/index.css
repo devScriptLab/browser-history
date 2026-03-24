@@ -1,0 +1,123 @@
+.app-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.browser-history-navbar {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  background-color: #3367d6;
+  padding: 20px;
+}
+
+.history-logo {
+  width: 80px;
+  height: 20px;
+  margin-left: 8px;
+  margin-right: 8px;
+}
+
+@media screen and (min-width: 768px) {
+  .history-logo {
+    width: 100px;
+    height: 26px;
+  }
+}
+
+.search-input-container {
+  display: flex;
+  background-color: #2850a7;
+  border: 1px solid #64748b;
+  margin: auto;
+}
+
+.search-logo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-right: 1px solid #64748b;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+@media screen and (min-width: 768px) {
+  .search-logo-container {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+}
+
+.search-logo {
+  width: 15px;
+  height: 15px;
+}
+
+@media screen and (min-width: 768px) {
+  .search-logo {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+.search-input {
+  background-color: transparent;
+  color: #ececec;
+  font-family: 'Roboto';
+  font-size: 12px;
+  border: none;
+  outline: none;
+  padding-left: 10px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+@media screen and (min-width: 768px) {
+  .search-input {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: 350px;
+  }
+}
+
+.browser-history {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  height: 100%;
+}
+
+.no-history {
+  color: #64748b;
+  font-family: 'Roboto';
+  font-size: 16px;
+  text-align: center;
+  align-self: center;
+}
+
+@media screen and (min-width: 768px) {
+  .no-history {
+    font-size: 21px;
+  }
+}
+
+.browser-history-list {
+  display: flex;
+  flex-direction: column;
+  padding-left: 0px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  margin-top: 30px;
+  border-radius: 8px;
+  box-shadow: 0px 0px 16px 0px #bfbfbf;
+  width: 90%;
+  height: fit-content;
+}
+
+@media screen and (min-width: 768px) {
+  .browser-history-list {
+    margin-top: 50px;
+  }
+}

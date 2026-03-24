@@ -1,0 +1,106 @@
+.history-item {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  list-style-type: none;
+  padding-top: 10px;
+  padding-left: 20px;
+  padding-bottom: 10px;
+  padding-right: 20px;
+}
+
+.history-item-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-left: 10px;
+}
+
+.time-accessed {
+  color: #475569;
+  font-family: 'Roboto';
+  font-size: 12px;
+  font-weight: 500;
+}
+
+@media screen and (min-width: 768px) {
+  .time-accessed {
+    font-size: 16px;
+  }
+}
+
+.app-logo {
+  width: 20px;
+  height: 20px;
+  margin-left: 20px;
+}
+
+@media screen and (min-width: 768px) {
+  .app-logo {
+    margin-left: 30px;
+  }
+}
+
+.app-details-container {
+  display: flex;
+  flex-direction: column;
+  margin-left: 8px;
+}
+
+@media screen and (min-width: 768px) {
+  .app-details-container {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+.domain-name {
+  color: #475569;
+  font-family: 'Roboto';
+  font-size: 12px;
+  font-weight: bold;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+
+@media screen and (min-width: 768px) {
+  .domain-name {
+    font-size: 16px;
+    margin-left: 8px;
+  }
+}
+
+.domain-url {
+  color: #64748b;
+  font-family: 'Roboto';
+  font-size: 12px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+
+@media screen and (min-width: 768px) {
+  .domain-url {
+    font-size: 14px;
+    margin-left: 8px;
+  }
+}
+
+.delete-logo {
+  width: 18px;
+  height: 18px;
+}
+
+@media screen and (min-width: 768px) {
+  .delete-logo {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+.delete-button {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
